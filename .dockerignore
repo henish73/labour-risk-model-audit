@@ -1,0 +1,8 @@
+data/raw
+docs
+notebooks
+.git
+**/node_modules
+**/__pycache__
+.venv
+prototype/frontend/dist

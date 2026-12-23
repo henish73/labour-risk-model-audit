@@ -1,0 +1,24 @@
+# Gitleaks Configuration: AI & Labour Market Navigator
+# Defines scan scope and path allowlists for secret detection
+
+title = "dataset_datascience gitleaks config"
+
+[extend]
+# Inherits default Gitleaks detection rules
+
+[allowlist]
+description = "Global allowlist for build artifacts, mock test fixtures, and synthetic data"
+paths = [
+    '''\.venv/''',
+    '''node_modules/''',
+    '''dist/''',
+    '''data/raw/.*\.csv''',
+    '''data/processed/.*\.csv''',
+    '''tests/conftest\.py''',
+    '''tests/test_api\.py''',
+    '''tests/test_generator\.py''',
+]
+
+regexes = [
+    '''AI-LAB-\d{5}''',
+]

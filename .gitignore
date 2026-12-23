@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+node_modules/
+dist/
+*.local
+.DS_Store
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+data/processed/*.parquet

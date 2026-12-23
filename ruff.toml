@@ -1,0 +1,6 @@
+line-length = 120
+extend-exclude = ["prototype/frontend", "notebooks"]
+
+[lint]
+select = ["E9", "F"]
+ignore = ["F841"]
